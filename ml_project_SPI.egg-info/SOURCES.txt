@@ -1,0 +1,7 @@
+setup.py
+ml_project_SPI.egg-info/PKG-INFO
+ml_project_SPI.egg-info/SOURCES.txt
+ml_project_SPI.egg-info/dependency_links.txt
+ml_project_SPI.egg-info/requires.txt
+ml_project_SPI.egg-info/top_level.txt
+src/__init__.py
